@@ -5,7 +5,7 @@ ID 用户身份证
 优惠券余额  推荐邀请得到的优惠券
 钱包余额
 ```
-###　表
+##　表
 ```
 create table STAGE_USER_RMB
 (
@@ -15,3 +15,4 @@ create table STAGE_USER_RMB
   update_date date default sysdate
 )
 ```
+------------------------------------------------
