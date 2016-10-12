@@ -49,7 +49,7 @@ create table STAGE_USER_RMB
 (
   ID VARCHAR2(256) not null,
   coupon NUMBER,
-	money NUMBER,
+  money NUMBER,
   update_date date default sysdate
 )
 ```
