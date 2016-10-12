@@ -66,7 +66,34 @@ ID
 消费方式
 ```
 
+---------------------------------------------------------------------------
 
+# 表4.邀请码邀请表
+## 字段说明
+```
+ID
+NUM 邀请总人数
+邀请码（Invitation ）  uuid
+
+```
+## 建表语句
+```
+create table STAGE_INVITATION
+(
+ID VARCHAR2(256) not null,
+NUM NUMBER, 
+UUID varchar2(32) default sys_guid() not null
+)
+```
+## 测试数据
+```
+插入一条测试数据:
+insert into STAGE_INVITATION （ID,NUM）VALUES('33102319930302031X',1)
+修改某个字段值：
+UPDATE STAGE_INVITATION set num =3 where ID='33102319930302031X'
+
+```
+---------------------------------------------------------------------------
 
 
 
