@@ -28,7 +28,7 @@ insert into stage_user(NAME,ID,E_MAIL,TEL,ADDRESS)
 values ('think','333033199609020512','think@163.com',18968200805,'浙江省杭州市西湖区音乐喷泉');
 
 insert into stage_user(NAME,ID,E_MAIL,TEL,ADDRESS) 
-values ('王画','332023199910033300','458285735@qq.com',18958085815,'浙江省杭州市拱墅区东方通信大厦');
+values ('王画','332023199910033300','458285735@qq.com',18958085815,'浙江省杭州市拱墅区水晶城');
 
 修改字段名：
 alter table STAGE_USER rename column EAMAIL to E_MAIL;
