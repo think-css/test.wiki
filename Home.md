@@ -95,7 +95,37 @@ UPDATE STAGE_INVITATION set num =3 where ID='332323198912010420'
 ```
 ---------------------------------------------------------------------------
 
+# 表5.消费方式编码表
+## 一、字段说明
+```
+消费方式编码
+消费方式名称
+```
+## 二、建表语句
+```
+create table STAGE_PAYMENT_CODE 
+(
+CODEID NUMBER,
+CODENAME VARCHAR2(256) 
+)
+```
+## 三、测试数据
+```
+代金券(1)、余额(2)、现金(3)、刷卡(4)、支付宝(5)、微信支付(6)、微博支付(7)、appplay(8)、其它支付方式(9)
+插入数据：
+insert into STAGE_PAYMENT_CODE（CODEID，CODENAME）values(1,'代金券');
+insert into STAGE_PAYMENT_CODE（CODEID，CODENAME）values(2,'余额');
+insert into STAGE_PAYMENT_CODE（CODEID，CODENAME）values(3,'现金');
+insert into STAGE_PAYMENT_CODE（CODEID，CODENAME）values(4,'刷卡');
+insert into STAGE_PAYMENT_CODE（CODEID，CODENAME）values(5,'支付宝');
+insert into STAGE_PAYMENT_CODE（CODEID，CODENAME）values(6,'微信支付');
+insert into STAGE_PAYMENT_CODE（CODEID，CODENAME）values(7,'微博支付');
+insert into STAGE_PAYMENT_CODE（CODEID，CODENAME）values(8,'appplay');
+insert into STAGE_PAYMENT_CODE（CODEID，CODENAME）values(9,'其它支付方式');
 
+```
+
+---------------------------------------------------------------------------
 
 
 
