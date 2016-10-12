@@ -22,13 +22,13 @@ create table stage_user
 drop table STAGE_USER 
 
 insert into stage_user(NAME,ID,E_MAIL,TEL,ADDRESS) 
-values ('陈盛盛','33102319930302031X','wchenshengsheng@163.com',18868807804,'浙江省杭州市西湖区东方通信大厦9楼东方通信有限公司');
+values ('王栋栋','33232319910802032X','wwangdongdong@163.com',18867890980,'浙江省杭州市西湖区');
 
 insert into stage_user(NAME,ID,E_MAIL,TEL,ADDRESS) 
-values ('think','331023199303020312','wchenshengsheng@163.com',18868807805,'浙江省杭州市西湖区东方通信大厦');
+values ('think','333033199609020512','think@163.com',18968200805,'浙江省杭州市西湖区音乐喷泉');
 
 insert into stage_user(NAME,ID,E_MAIL,TEL,ADDRESS) 
-values ('王画','331023199303020300','549284735@qq.com',18868807805,'浙江省杭州市西湖区东方通信大厦');
+values ('王画','332023199910033300','458285735@qq.com',18958085815,'浙江省杭州市拱墅区东方通信大厦');
 
 修改字段名：
 alter table STAGE_USER rename column EAMAIL to E_MAIL;
@@ -88,9 +88,9 @@ UUID varchar2(32) default sys_guid() not null
 ## 测试数据
 ```
 插入一条测试数据:
-insert into STAGE_INVITATION （ID,NUM）VALUES('33102319930302031X',1)
+insert into STAGE_INVITATION （ID,NUM）VALUES('332323198912010420',1)
 修改某个字段值：
-UPDATE STAGE_INVITATION set num =3 where ID='33102319930302031X'
+UPDATE STAGE_INVITATION set num =3 where ID='332323198912010420'
 
 ```
 ---------------------------------------------------------------------------
